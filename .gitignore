@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 starter/*.reran.ipynb
 starter/*.executed.ipynb
+starter/~$*.xlsx
