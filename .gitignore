@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+starter/*.reran.ipynb
+starter/*.executed.ipynb
